@@ -7,7 +7,7 @@ Inspired by Cynthia Ugwu’s iconic portfolio — redesigned for 2025, featuring
 
 🚀 Live Demo
 
-🔗
+🔗https://mordernweb-jay.netlify.app/
 
 🛠 Tech Stack
 
